@@ -1,13 +1,15 @@
 <div align="center">
-  <img src="assets/icon.jpg" alt="Ícone do Keeper" width="96" height="96" />
+
+  <img src="assets/icon.jpg" alt="Ícone do Keeper" width="128" height="128" />
+
   <h1>Keeper</h1>
-  <p><strong>Textos, tabelas, imagens e arquivos sempre à mão — num só lugar, offline e portátil.</strong></p>
+  <h3>Textos, tabelas, imagens e arquivos sempre à mão — offline e portátil.</h3>
 
   <p>
-    <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/vers%C3%A3o-1.0.0-6E8BFF?style=flat-square" alt="Versão 1.0.0" /></a>
-    <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows 10 e 11" />
-    <img src="https://img.shields.io/badge/Rust-edition%202021-000000?style=flat-square&logo=rust" alt="Rust edition 2021" />
-    <img src="https://img.shields.io/badge/licen%C3%A7a-a%20definir-lightgrey?style=flat-square" alt="Licença a definir" />
+    <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/vers%C3%A3o-1.1.0-6E8BFF?style=for-the-badge&labelColor=0d1117" alt="Versão 1.1.0" /></a>
+    <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&labelColor=0d1117&logo=windows&logoColor=white" alt="Windows 10 e 11" />
+    <img src="https://img.shields.io/badge/Rust-edition%202021-DEA584?style=for-the-badge&labelColor=0d1117&logo=rust&logoColor=white" alt="Rust edition 2021" />
+    <img src="https://img.shields.io/badge/licen%C3%A7a-a%20definir-8B919C?style=for-the-badge&labelColor=0d1117" alt="Licença a definir" />
   </p>
 
   <p>
@@ -16,46 +18,69 @@
     <a href="#tipos-de-arquivo">Tipos de arquivo</a> ·
     <a href="#como-usar">Como usar</a> ·
     <a href="#dados-e-backup">Dados e backup</a> ·
+    <a href="#instalacao">Instalação</a> ·
     <a href="#compilando">Compilando</a> ·
     <a href="#versionamento-e-changelog">Changelog</a>
   </p>
+
+  <br>
+
+  <img src="assets/screenshot.png" alt="Janela do Keeper com abas de categorias, itens fixados, tabela e imagem" width="860" />
+
 </div>
+
+> **Versão atual:** `1.1.0` · veja o [CHANGELOG](CHANGELOG.md).
 
 ---
 
-## Sobre
+<div align="center">
+<h2><a id="sobre"></a>Sobre</h2>
+</div>
 
 **Keeper** é um aplicativo desktop portátil para Windows feito para guardar aquilo que você usa o tempo todo: trechos de texto, tabelas, imagens e arquivos. Tudo fica organizado em categorias, com cópia em um clique, busca, itens fixados e backup em arquivo único.
 
 Feito em **Rust** com **egui/eframe**, o Keeper roda localmente, sem conta, sem nuvem e sem telemetria. Os dados ficam num banco **SQLite** ao lado do executável, então a pasta inteira pode ser copiada de um computador para outro.
 
-> **Versão atual:** `1.0.0` · veja o [CHANGELOG](CHANGELOG.md).
+<div align="center">
+
+<img src="https://img.shields.io/badge/sem%20conta-e%20sem%20nuvem-6E8BFF?style=flat-square&labelColor=0d1117" alt="Sem conta e sem nuvem" />
+<img src="https://img.shields.io/badge/100%25-offline-74C69D?style=flat-square&labelColor=0d1117" alt="100% offline" />
+<img src="https://img.shields.io/badge/port%C3%A1til-1%20arquivo-E0A94A?style=flat-square&labelColor=0d1117" alt="Portátil: 1 arquivo" />
+<img src="https://img.shields.io/badge/dados-SQLite-6E8BFF?style=flat-square&labelColor=0d1117" alt="Dados em SQLite" />
+
+</div>
 
 ---
 
-## Recursos
+<div align="center">
+<h2><a id="recursos"></a>Recursos</h2>
+</div>
 
-| Recurso | Descrição |
-|---|---|
-| **Categorias em abas** | Crie, renomeie, reordene arrastando e exclua categorias. |
-| **Quatro tipos de item** | Texto, tabela, imagem e arquivo. |
-| **Cópia em um clique** | Clique num texto, tabela ou imagem para copiar na hora. |
-| **Arquivos com Abrir/Salvar** | Clique num arquivo e escolha **Abrir** ou **Salvar como…**. |
-| **Colar da área de transferência** | `Ctrl+V` salva texto ou imagem copiada de outro programa. |
-| **Fixar no topo** | Marque itens importantes com a estrela; eles aparecem primeiro. |
-| **Busca por categoria** | Filtre os itens pelo título ou conteúdo. |
-| **Datas e tamanhos** | Cada item mostra data, hora e tamanho em KB/MB. |
-| **Bandeja do sistema** | Feche a janela e continue com o Keeper na bandeja. |
-| **Atalho global** | `Ctrl+Alt+K` mostra ou oculta a janela de qualquer lugar. |
-| **Iniciar com o Windows** | Opcional, ativado nas configurações. |
-| **Instância única** | Abrir o `.exe` de novo apenas traz a janela existente. |
-| **Backup completo** | Exporte/importe tudo num único arquivo `.keeper`. |
-| **Dados portáteis** | Pasta `KeeperData` ao lado do `.exe`, com migração automática. |
-| **Tema escuro** | Interface minimalista, tipografia Segoe UI e paleta escura. |
+- **Categorias em abas** — crie, renomeie, reordene arrastando e exclua categorias.
+- **Quatro tipos de item** — texto, tabela, imagem e arquivo.
+- **Cópia em um clique** — clique num texto, tabela ou imagem para copiar na hora.
+- **Arquivos com Abrir/Salvar** — clique num arquivo e escolha **Abrir** ou **Salvar como…**.
+- **Colar da área de transferência** — `Ctrl+V` salva texto ou imagem copiada de outro programa.
+- **Fixar no topo** — marque itens importantes com a estrela; eles aparecem primeiro.
+- **Busca por categoria** — filtre os itens pelo título ou conteúdo.
+- **Datas e tamanhos** — cada item mostra data, hora e tamanho em KB/MB.
+- **Bandeja do sistema** — feche a janela e continue com o Keeper na bandeja.
+- **Atalho global** — `Ctrl+Alt+K` mostra ou oculta a janela de qualquer lugar.
+- **Iniciar com o Windows** — opcional, ativado nas configurações.
+- **Instância única** — abrir o `.exe` de novo apenas traz a janela existente.
+- **Backup completo** — exporte/importe tudo num único arquivo `.keeper`.
+- **Dados portáteis** — pasta `KeeperData` ao lado do `.exe`, com migração automática.
+- **Barra de título própria** — janela sem a barra nativa do Windows, com arrastar, minimizar, maximizar, fechar e redimensionamento pelas bordas.
+- **Tema escuro** — interface minimalista, tipografia Segoe UI e paleta escura.
+
+> [!TIP]
+> Comece pelos botões **+ Texto**, **Colar** e **Imagem** no topo. Arraste arquivos para a janela para anexar de uma vez.
 
 ---
 
-## Tipos de arquivo
+<div align="center">
+<h2><a id="tipos-de-arquivo"></a>Tipos de arquivo</h2>
+</div>
 
 O botão **Arquivo** aceita **qualquer extensão**. O programa guarda os bytes originais do arquivo, sem converter nem modificar. Algumas extensões recebem tratamento especial para deixar o item mais útil:
 
@@ -76,14 +101,16 @@ O botão **Arquivo** aceita **qualquer extensão**. O programa guarda os bytes o
 
 ---
 
-## Como usar
+<div align="center">
+<h2><a id="como-usar"></a>Como usar</h2>
+</div>
 
 1. **Execute `Keeper.exe`.** Não há instalador; o programa é portátil.
 2. **Crie uma categoria** com o botão `+` nas abas, ou use a categoria **Geral** já existente.
 3. **Adicione itens** pelos botões `+ Texto`, `Colar`, `+ Tabela`, `Imagem` e `Arquivo` — ou arraste arquivos para dentro da janela.
 4. **Clique num item** para copiar texto/tabela/imagem. Em arquivos, escolha **Abrir** ou **Salvar como…**.
 5. **Fixe itens importantes** clicando na estrela `☆`. Eles vão para o topo da categoria.
-6. **Use o menu `⋯`** do item para editar, duplicar ou excluir.
+6. **Use o menu `…`** do item (ou clique com o botão direito no cartão) para editar, duplicar ou excluir.
 7. **Feche a janela** para manter o Keeper na bandeja. Use `Ctrl+Alt+K` para mostrá-lo novamente.
 
 ### Atalhos e gestos
@@ -95,10 +122,11 @@ O botão **Arquivo** aceita **qualquer extensão**. O programa guarda os bytes o
 | Clique no item | Copia (texto/tabela/imagem) ou abre opções (arquivo) |
 | Duplo clique | Edita o item (texto/tabela/imagem) ou abre opções (arquivo) |
 | `☆` / `★` | Fixa/desafixa o item |
-| `⋯` | Editar, duplicar ou excluir |
+| `…` ou botão direito | Editar, duplicar ou excluir |
 | Arrastar aba | Reordena categorias |
 | Botão direito na aba | Renomear, mover ou excluir a categoria |
 | Arrastar arquivo | Anexa à categoria atual |
+| Arrastar a faixa superior | Move a janela; clique duplo maximiza ou restaura |
 | Fechar a janela | Mantém o Keeper na bandeja (se ativado) |
 
 > [!NOTE]
@@ -106,7 +134,9 @@ O botão **Arquivo** aceita **qualquer extensão**. O programa guarda os bytes o
 
 ---
 
-## Dados e backup
+<div align="center">
+<h2><a id="dados-e-backup"></a>Dados e backup</h2>
+</div>
 
 O Keeper grava tudo ao lado do executável, na pasta `KeeperData`:
 
@@ -129,7 +159,15 @@ KeeperData/
 
 ---
 
-## Instalação
+<div align="center">
+<h2><a id="instalacao"></a>Instalação</h2>
+
+<p>
+  <img src="https://img.shields.io/badge/sem%20instalador-s%C3%B3%20o%20.exe-6E8BFF?style=for-the-badge&labelColor=0d1117" alt="Sem instalador: só o .exe" />
+  <img src="https://img.shields.io/badge/tamanho-~5%20MB-74C69D?style=for-the-badge&labelColor=0d1117" alt="Tamanho aproximado de 5 MB" />
+</p>
+
+</div>
 
 1. Baixe o `Keeper.exe` na página de **Releases** do repositório.
 2. Coloque o executável numa pasta em que você tenha permissão de escrita (por exemplo, `C:\Keeper`).
@@ -141,7 +179,9 @@ KeeperData/
 
 ---
 
-## Compilando
+<div align="center">
+<h2><a id="compilando"></a>Compilando</h2>
+</div>
 
 **Requisitos:** Windows 10/11, [Rust](https://rustup.rs/) estável (edition 2021) e toolchain MSVC.
 
@@ -157,12 +197,14 @@ O SQLite é compilado junto com o projeto (`rusqlite` com a feature `bundled`), 
 
 ---
 
-## Estrutura do projeto
+<div align="center">
+<h2><a id="estrutura"></a>Estrutura do projeto</h2>
+</div>
 
 | Arquivo | Responsabilidade |
 |---|---|
 | `src/main.rs` | Entrada do programa, instância única, banco, migração de dados e janela do eframe |
-| `src/app.rs` | Interface, ações, editores, diálogos e janelas |
+| `src/app.rs` | Interface, ações, editores, diálogos, barra de título própria e redimensionamento |
 | `src/model.rs` | Tipos `Item`, `Category`, `TableData` e `ItemKind` |
 | `src/db.rs` | Esquema SQLite, CRUD, ordenação e hash de conteúdo |
 | `src/transfer.rs` | Exportação/importação `.keeper` e backups |
@@ -172,11 +214,15 @@ O SQLite é compilado junto com o projeto (`rusqlite` com a feature `bundled`), 
 | `src/settings.rs` | Preferências em `settings.json` |
 | `src/theme.rs` | Paleta escura, fontes e estilos |
 | `assets/icon.jpg` | Ícone do aplicativo |
+| `assets/screenshot.png` | Captura de tela usada no README |
+| `dist/` | Versão portátil pronta para copiar: `Keeper.exe` + `LEIA-ME.txt` |
 | `KeeperData/` | Dados em tempo de execução (não versionar) |
 
 ---
 
-## Versionamento e changelog
+<div align="center">
+<h2><a id="versionamento-e-changelog"></a>Versionamento e changelog</h2>
+</div>
 
 O projeto segue o [Versionamento Semântico](https://semver.org/lang/pt-BR/) no formato **MAJOR.MINOR.PATCH**:
 
@@ -196,7 +242,9 @@ Consulte o [CHANGELOG](CHANGELOG.md) para o histórico completo.
 
 ---
 
-## Limitações
+<div align="center">
+<h2><a id="limitacoes"></a>Limitações</h2>
+</div>
 
 - Apenas **Windows** (o aplicativo usa APIs nativas do sistema).
 - Sem sincronização em nuvem, contas ou colaboração.
@@ -206,12 +254,16 @@ Consulte o [CHANGELOG](CHANGELOG.md) para o histórico completo.
 
 ---
 
-## Licença
+<div align="center">
+<h2><a id="licenca"></a>Licença</h2>
+</div>
 
 Este projeto ainda não possui uma licença definida. Antes de redistribuir ou reutilizar o código, entre em contato pelo repositório.
 
 ---
 
 <div align="center">
+
   <sub>Feito com Rust, egui/eframe, SQLite, arboard, rfd e tray-icon.</sub>
+
 </div>

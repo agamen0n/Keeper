@@ -4,11 +4,25 @@ Todas as mudanças notáveis deste projeto são documentadas neste arquivo.
 
 O formato é baseado no [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
-A versão canônica do aplicativo fica em `Cargo.toml` (campo `[package] version`) e deve ser atualizada junto com uma entrada neste arquivo a cada alteração.
+## [1.1.0] - 2026-12-15
 
-## [Não lançado]
+### Adicionado
 
-Nenhuma mudança pendente.
+- Barra de título própria: a janela não usa mais a barra nativa do Windows. A faixa superior serve para arrastar a janela; clique duplo nela maximiza ou restaura.
+- Botões próprios de **Minimizar**, **Maximizar/Restaurar** e **Fechar** no canto direito da faixa superior, desenhados pelo app e com dica ao passar o mouse. Fechar segue o mesmo fluxo de antes (bandeja).
+- Redimensionamento pelas bordas: as laterais, o topo, a base e os cantos da janela têm alça de 6 px; o cursor muda e o clique inicia o redimensionamento do sistema.
+
+### Alterado
+
+- A área das abas passou a ter largura limitada para dar lugar aos botões da janela.
+
+## [1.0.3] - 2026-12-07
+
+### Corrigido
+
+- O menu do botão de opções abria e fechava no mesmo instante: o clique que o abria era lido como "clique fora" e o menu nunca aparecia. Agora ele permanece aberto até você escolher uma opção, clicar fora ou pressionar `Esc`.
+- O botão de opções passou a ser desenhado com três pontos pintados diretamente na tela (sem depender da fonte), então nunca aparece como um quadrado vazio, e destaca ao passar o mouse.
+- Cliques no botão de opções deixaram de ser interpretados pelo cartão do item (não copiam nem abrem mais o item por engano).
 
 ## [1.0.2] - 2026-12-06
 
