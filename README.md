@@ -9,7 +9,7 @@
     <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/vers%C3%A3o-1.1.0-6E8BFF?style=for-the-badge&labelColor=0d1117" alt="Versão 1.1.0" /></a>
     <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&labelColor=0d1117&logo=windows&logoColor=white" alt="Windows 10 e 11" />
     <img src="https://img.shields.io/badge/Rust-edition%202021-DEA584?style=for-the-badge&labelColor=0d1117&logo=rust&logoColor=white" alt="Rust edition 2021" />
-    <img src="https://img.shields.io/badge/licen%C3%A7a-a%20definir-8B919C?style=for-the-badge&labelColor=0d1117" alt="Licença a definir" />
+    <img src="https://img.shields.io/badge/licen%C3%A7a-GPLv3-6E8BFF?style=for-the-badge&labelColor=0d1117" alt="Licença GPLv3" />
   </p>
 
   <p>
@@ -186,7 +186,7 @@ KeeperData/
 **Requisitos:** Windows 10/11, [Rust](https://rustup.rs/) estável (edition 2021) e toolchain MSVC.
 
 ```bash
-git clone https://github.com/SEU-USUARIO/keeper.git
+git clone https://github.com/agamen0n/Keeper.git
 cd keeper
 cargo build --release
 ```
@@ -258,7 +258,9 @@ Consulte o [CHANGELOG](CHANGELOG.md) para o histórico completo.
 <h2><a id="licenca"></a>Licença</h2>
 </div>
 
-Este projeto ainda não possui uma licença definida. Antes de redistribuir ou reutilizar o código, entre em contato pelo repositório.
+O Keeper é distribuído sob a **GNU General Public License v3.0 (GPL-3.0)**. O texto completo está no arquivo [LICENSE](LICENSE).
+
+Em resumo: você pode usar, estudar, compartilhar e modificar o programa. Se distribuir uma versão modificada, ela deve continuar sob a GPL-3.0 e o código-fonte deve ficar disponível.
 
 ---
 
