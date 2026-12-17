@@ -4,6 +4,25 @@ Todas as mudanças notáveis deste projeto são documentadas neste arquivo.
 
 O formato é baseado no [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR/).
 
+A versão canônica do aplicativo fica em `Cargo.toml` (campo `[package] version`) e deve ser atualizada junto com uma entrada neste arquivo a cada alteração.
+
+## [Não lançado]
+
+Nenhuma mudança pendente.
+
+## [1.2.0] - 2026-12-17
+
+### Adicionado
+
+- Ao anexar um arquivo (botão **Arquivo** ou arrastar e soltar), o Keeper abre o editor com o campo **Título**, igual aos itens de texto, tabela e imagem. O título é o nome/descrição usado pela busca; se ficar vazio, vale o nome do arquivo.
+- O nome original do arquivo é guardado à parte, então **Abrir** e **Salvar como…** continuam usando o nome e a extensão originais.
+- Arquivos existentes ganham o campo de título preenchido com o nome do arquivo na primeira abertura, sem perda de dados.
+
+### Alterado
+
+- O menu **…** dos itens de arquivo agora tem **Renomear**, e a janela de opções do arquivo ganhou o botão **Renomear**.
+- O banco SQLite ganhou a coluna `file_name`, criada automaticamente em bancos antigos. O backup `.keeper` inclui esse campo (backups antigos continuam compatíveis).
+
 ## [1.1.0] - 2026-12-15
 
 ### Adicionado

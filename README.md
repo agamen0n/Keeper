@@ -10,7 +10,7 @@
   <h3>Textos, tabelas, imagens e arquivos sempre à mão — offline e portátil.</h3>
 
   <p>
-    <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/vers%C3%A3o-1.1.0-6E8BFF?style=for-the-badge&labelColor=0d1117" alt="Versão 1.1.0" /></a>
+    <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/vers%C3%A3o-1.2.0-6E8BFF?style=for-the-badge&labelColor=0d1117" alt="Versão 1.2.0" /></a>
     <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&labelColor=0d1117&logo=windows&logoColor=white" alt="Windows 10 e 11" />
     <img src="https://img.shields.io/badge/Rust-edition%202021-DEA584?style=for-the-badge&labelColor=0d1117&logo=rust&logoColor=white" alt="Rust edition 2021" />
     <img src="https://img.shields.io/badge/licen%C3%A7a-GPLv3-6E8BFF?style=for-the-badge&labelColor=0d1117" alt="Licença GPLv3" />
@@ -33,7 +33,7 @@
 
 </div>
 
-> **Versão atual:** `1.1.0` · veja o [CHANGELOG](CHANGELOG.md).
+> **Versão atual:** `1.2.0` · veja o [CHANGELOG](CHANGELOG.md).
 
 ---
 
@@ -63,6 +63,7 @@ Feito em **Rust** com **egui/eframe**, o Keeper roda localmente, sem conta, sem 
 - **Categorias em abas** — crie, renomeie, reordene arrastando e exclua categorias.
 - **Quatro tipos de item** — texto, tabela, imagem e arquivo.
 - **Cópia em um clique** — clique num texto, tabela ou imagem para copiar na hora.
+- **Arquivos com nome próprio** — ao anexar um arquivo, escolha um título/descrição como nos outros itens; o nome original é mantido para **Abrir**/**Salvar como…**.
 - **Arquivos com Abrir/Salvar** — clique num arquivo e escolha **Abrir** ou **Salvar como…**.
 - **Colar da área de transferência** — `Ctrl+V` salva texto ou imagem copiada de outro programa.
 - **Fixar no topo** — marque itens importantes com a estrela; eles aparecem primeiro.

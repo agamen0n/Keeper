@@ -10,7 +10,7 @@
   <h3>Texts, tables, images and files always at hand — offline and portable.</h3>
 
   <p>
-    <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-1.1.0-6E8BFF?style=for-the-badge&labelColor=0d1117" alt="Version 1.1.0" /></a>
+    <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-1.2.0-6E8BFF?style=for-the-badge&labelColor=0d1117" alt="Version 1.2.0" /></a>
     <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&labelColor=0d1117&logo=windows&logoColor=white" alt="Windows 10 and 11" />
     <img src="https://img.shields.io/badge/Rust-edition%202021-DEA584?style=for-the-badge&labelColor=0d1117&logo=rust&logoColor=white" alt="Rust edition 2021" />
     <img src="https://img.shields.io/badge/license-GPLv3-6E8BFF?style=for-the-badge&labelColor=0d1117" alt="GPLv3 license" />
@@ -33,7 +33,7 @@
 
 </div>
 
-> **Current version:** `1.1.0` · see the [CHANGELOG](CHANGELOG.md).
+> **Current version:** `1.2.0` · see the [CHANGELOG](CHANGELOG.md).
 
 ---
 
@@ -63,6 +63,7 @@ Built in **Rust** with **egui/eframe**, Keeper runs locally, with no account, no
 - **Category tabs** — create, rename, reorder by dragging and delete categories.
 - **Four item types** — text, table, image and file.
 - **One-click copy** — click a text, table or image to copy it right away.
+- **Files with their own name** — when attaching a file, choose a title/description like other items; the original file name is kept for **Open**/**Save as…**.
 - **Files with Open/Save** — click a file and choose **Open** or **Save as…**.
 - **Paste from clipboard** — `Ctrl+V` saves text or an image copied from another program.
 - **Pin to the top** — mark important items with the star; they appear first.
