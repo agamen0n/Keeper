@@ -1,5 +1,9 @@
 <div align="center">
 
+  <p>
+    <a href="README.en.md"><img src="https://img.shields.io/badge/lang-English-6E8BFF?style=for-the-badge&labelColor=0d1117&logo=googletranslate&logoColor=white" alt="Read this README in English" /></a>
+  </p>
+
   <img src="assets/icon.jpg" alt="Ícone do Keeper" width="128" height="128" />
 
   <h1>Keeper</h1>
